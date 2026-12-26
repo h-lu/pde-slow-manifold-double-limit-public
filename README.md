@@ -4,7 +4,7 @@
 
 [![Paper](https://img.shields.io/badge/Paper-PDF-blue)](paper/fold.pdf) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE.md) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656614.svg)](https://doi.org/10.5281/zenodo.25656614)
 
-[Zenodo preprint and reproduction archive](https://doi.org/10.5281/zenodo.25656614) · Hexagon submission 2612.08376 (received; publication pending).
+[Zenodo preprint and reproduction archive](https://doi.org/10.5281/zenodo.25656614) · [Hexagon 2612.08376v1](https://hexagonmath.org/2612.08376v1).
 
 ## The problem and why it matters
 
