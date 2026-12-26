@@ -1,0 +1,24 @@
+case	test	value
+bases	same column / incompatible output bases	1 / 0
+bases	inverse distance after one input sign change	2
+figure4	V_perp	(9/10, 9/5)
+diagram3	V_perp	(13/25, 13/10)
+figure2	ratio exp(-age*mu)	1
+figure2	ratio exp(-age*mu)	12/25
+figure2	ratio exp(-age*mu)	1/10
+weak_prefix	inverse cost with fixed tail	3/2
+weak_prefix	low difference hiding in mismatched tails	3
+entrance	relative low residual after +delta	-i**2/(2*k*(i + k))
+entrance	k=64, i=5	-25/8832
+entrance	k=256, i=5	-25/133632
+entrance	k=4096, i=5	-25/33595392
+terminal_functional	low	0
+terminal_functional	high	0
+terminal_functional	velocity	0
+rank_one	case one, image of -v	(0, 0, 1)
+rank_one	case two, normal coordinate	chi
+section_constraints	bound for X, weight=9/10 A0	508838/4369
+section_constraints	bound for X, weight=27/10 A0	525542/12721
+section_constraints	integral cost for Q	1250040000/179
+section_constraints	upper bound for gamma from Q	179/1250040000
+rank_one	last error exponent in A0*T units	3/10

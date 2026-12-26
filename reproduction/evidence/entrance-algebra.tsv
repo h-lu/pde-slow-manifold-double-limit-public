@@ -1,0 +1,13 @@
+location	test	exact_identity
+7.1	endpoint determinant	2 qb (mu2-mu1)/((mu1-pb)(mu2-pb))
+Section 7.2 proof of B	label radius upper endpoint	(4/3)(r/4)=r/3
+7.1	lag multiplier	m'+kappa m=2 exp(-2t), m(0)=0, m(t,2)=2t exp(-2t)
+entrance counterexample	v derivative at fixed u	Av=-(1+2 rb)/3, Bv=(4+2 rb)/3
+entrance counterexample	Hessian on A=0 and B=t	t^4 Fvv/F = 4 Bv^2 - 4t(Bv^2+4 Av^2)
+entrance counterexample	c=abs(cos y)	cos(2y)-2c=-1-2c(1-c) <= -1 for 0<=c<=1
+B and 8.3	combining bounds	x+y <= (1/a+(1+C/a)/b) D when ay<=D and bx-Cy<=D
+[3] (32c)	no second-mode square in its own equation	integral_0^pi cos(y)^3 dy = 0
+[3] (32a,b)	homogeneous first crossing	q(0)=0, q'=sqrt(2)(u1 q+eps), q=u1'
+[3] (32c,d)	forced solution	u2'-A' u2=-z exp(-eps d t), u2(0)=0, u2'(0)=-z
+10.23	open endpoint	A*/3+lambda/3=(A*+lambda)/3
+B.6	product rule after adjoint pairing	(Gamma <w,Z>)'=Gamma <w,H>

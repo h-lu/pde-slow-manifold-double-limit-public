@@ -1,0 +1,13 @@
+check	quantity	reduced_value
+three columns, d0=0	-m0*m1*q + m0*m2*q	m0*q*(-m1 + m2)
+two input modes	2*m1*q - 2*m2*q	2*q*(m1 - m2)
+F1 initial	q	q
+F1 equation	-v*exp(-eps*r) + v*(-eps*exp(-eps*r) + exp(-r))/(1 - eps) + v*(exp(-eps*r) - exp(-r))/(1 - eps)	0
+F2 equation	0	0
+order one	1/(2*eps)	1/(2*eps)
+order two, B=dot Dvv and C=Duv	B/(4*eps**2) + 2*C*((q - v/(1 - eps))/(eps + 1) + v/(2*eps*(1 - eps)))	B/(4*eps**2) + C*(2*eps*q + v)/(eps*(eps + 1))
+lag identity	2*L*p*(-exp(-L*t) + exp(-2*t))/(L - 2) + 2*p*(L*exp(-L*t) - 2*exp(-2*t))/(L - 2)	2*p*exp(-2*t)
+lag resonance	2*p*t*exp(-2*t)	2*p*t*exp(-2*t)
+equal-mean variation	Z*fv + fu*(Y + sig*(p0 + q0)) - sig*(fu*(p0 + q0) + fv*(zt - 1))	Y*fu + fv*(Z + sig*(1 - zt))
+weighted adjoint, A.7	h0*w0 + h1*w1 + h2*w2	h0*w0 + h1*w1 + h2*w2
+adjoint after the rate shift, B.6	h0*w0 + h1*w1 + h2*w2	h0*w0 + h1*w1 + h2*w2

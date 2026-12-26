@@ -1,0 +1,18 @@
+key	item	check
+fig:delay	sections	common entry height and exit abscissa, positive delay
+fig:open	vertical / horizontal radii	1, .48, .10
+diag:proofs	input to lifted tangent	three data maps, one evolution, three comparison branches
+diag:means	initial time left	target 1.283, curve 1.283039 cm
+diag:means	initial time right	target 2.151, curve 2.150653 cm
+diag:means	equal mean lower	target 2.111, curve 2.111424 cm
+diag:means	equal mean upper	target 2.847, curve 2.847326 cm
+diag:means	late mean upper	target 3.386, curve 3.386339 cm
+diag:means	half-age guide	target 2.431, curve 2.431355 cm
+diag:means	restart guide	target 2.478, curve 2.477536 cm
+fig:bc	arrow origins and ends	T_box to -beta, tau to both ends, -beta to T_box
+fig:pair	difference 1	249/50 - 101/25 = 47/50 in drawing units
+fig:pair	normal to the old line	perpendicular component (9/10, 9/5)
+diag:beats	difference 1	117/20 - 23/5 = 5/4 in drawing units
+diag:beats	difference 2	507/100 - 191/50 = 5/4 in drawing units
+diag:beats	normal to the old line	perpendicular component (13/25, 13/10)
+diag:normal	projected component	V - v = (0, 7/4)

@@ -1,0 +1,32 @@
+case	j	k	difference	coefficient	sum	coefficient
+two inputs	29	29	0	1	58	sqrt(2)/2
+two inputs	256	256	0	1	512	sqrt(2)/2
+two inputs	29	28	1	sqrt(2)/2	57	sqrt(2)/2
+two inputs	256	255	1	sqrt(2)/2	511	sqrt(2)/2
+two inputs	29	27	2	sqrt(2)/2	56	sqrt(2)/2
+two inputs	256	254	2	sqrt(2)/2	510	sqrt(2)/2
+pulse	7	5	2	1/2	12	1/2
+pulse	15	12	3	1/2	27	1/2
+pulse	22	15	7	1/2	37	1/2
+omitted pair	2048	2049	1	sqrt(2)/2	4097	sqrt(2)/2
+omitted pair	3072	3074	2	sqrt(2)/2	6146	sqrt(2)/2
+omitted pair	4096	4099	3	sqrt(2)/2	8195	sqrt(2)/2
+omitted pair	5120	5124	4	sqrt(2)/2	10244	sqrt(2)/2
+omitted pair	6144	6149	5	sqrt(2)/2	12293	sqrt(2)/2
+omitted pair	7168	7174	6	sqrt(2)/2	14342	sqrt(2)/2
+omitted pair	8192	8199	7	sqrt(2)/2	16391	sqrt(2)/2
+omitted pair	9216	9224	8	sqrt(2)/2	18440	sqrt(2)/2
+omitted pair	10240	10249	9	sqrt(2)/2	20489	sqrt(2)/2
+omitted pair	11264	11274	10	sqrt(2)/2	22538	sqrt(2)/2
+omitted pair	12288	12299	11	sqrt(2)/2	24587	sqrt(2)/2
+omitted pair	13312	13324	12	sqrt(2)/2	26636	sqrt(2)/2
+omitted pair	14336	14349	13	sqrt(2)/2	28685	sqrt(2)/2
+omitted pair	15360	15374	14	sqrt(2)/2	30734	sqrt(2)/2
+omitted pair	16384	16399	15	sqrt(2)/2	32783	sqrt(2)/2
+omitted pair	17408	17424	16	sqrt(2)/2	34832	sqrt(2)/2
+omitted pair	18432	18449	17	sqrt(2)/2	36881	sqrt(2)/2
+omitted pair	19456	19474	18	sqrt(2)/2	38930	sqrt(2)/2
+omitted pair	20480	20499	19	sqrt(2)/2	40979	sqrt(2)/2
+omitted pair	21504	21524	20	sqrt(2)/2	43028	sqrt(2)/2
+omitted pair	22528	22549	21	sqrt(2)/2	45077	sqrt(2)/2
+omitted pair	23552	23574	22	sqrt(2)/2	47126	sqrt(2)/2
