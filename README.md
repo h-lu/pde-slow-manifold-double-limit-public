@@ -19,7 +19,7 @@ The three results distinguish existence of an actual PDE manifold, metric approx
 
 ## Read and reproduce
 
-- [English paper (51 pages)](paper/fold.pdf) · [single-file LaTeX](paper/fold.tex) · [Chinese reading guide](paper/guide-zh.pdf)
+- [English paper (51 pages)](paper/fold.pdf) · [single-file LaTeX](paper/fold.tex)
 - [Reproducibility checks](reproduction/README.md): standalone mathematical identity checks, finite numerical comparisons and schematic-geometry checks. These finite calculations complement but do not replace the proofs.
 - `SHA256SUMS`: release file integrity. The paper is the exact frozen version. The mathematical statements and proofs were independently internally reviewed; Lean formalization is not yet complete. No Palomar registration is claimed.
 
