@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: Galerkin limits of slow manifolds through a reaction–diffusion fold
+  description: >-
+    Lean proofs of five principal results for a fast–slow reaction–diffusion
+    system: infinite-dimensional local invariant manifold continuation,
+    sharp Galerkin and singular point-set convergence, noncommuting limits of
+    tangent projections, an obstruction for a prescribed entrance, and a strict
+    rank-resolution equivalence for an admissible rich smooth reaction class.
+  authors:
+    - Haibo Lu
+  responsible_maintainers:
+    - Haibo Lu
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.AP
+    - math.DS
+  msc2020:
+    - 35K57
+    - 35B25
+sources:
+  - title: Galerkin limits of slow manifolds through a reaction–diffusion fold
+    authors:
+      - Haibo Lu
+    type: paper
+    relationship: formalizes
+    license: CC-BY-4.0
+    location: https://github.com/h-lu/pde-slow-manifold-double-limit-public/blob/917382b7bdc0209af94ef6af21853be96fb40b43/paper/fold.pdf
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      models:
+        - GPT-6.3 Astra
+      tool_setup: Lean 4.36.0 and pinned Mathlib
+  notes: AI-assisted statement preparation, proof development, mathematical correspondence and proof verification.
+review:
+  status: Local proof verification completed
+  notes: >-
+    Five statement types passed independent semantic review. The five actual
+    proof declarations passed Lean checker, Con-Ron and NanoDa on their exact
+    exports, using only propext, Quot.sound and Classical.choice.
+    Official Comparator verification is tracked separately by CI.
+alignment:
+  statements:
+    - source: Theorem A
+      lean: FoldManifolds.theorem_A
+      module: Solution
+      status: proved
+    - source: Theorem B
+      lean: FoldManifolds.theorem_B
+      module: Solution
+      status: proved
+    - source: Theorem C
+      lean: FoldManifolds.theorem_C
+      module: Solution
+      status: proved
+    - source: Theorem 8.3
+      lean: FoldManifolds.theorem_8_3
+      module: Solution
+      status: proved
+    - source: Theorem 10.6
+      lean: FoldManifolds.theorem_10_6
+      module: Solution
+      status: proved
+fidelity:
+  divergences: >-
+    Uses isometric weighted coordinates on real Hilbert sequence spaces; rank zero
+    represents all PDE modes. Mild evolution is specified by all scalar heat
+    identities with continuous Hilbert forcing. Theorem 10.6 is relative to a
+    rich admissible reaction class on the fixed interval of length pi and
+    available common sections and exponent; the local graph and all same-mean
+    competitors share a positive rank-uniform fluctuation neighborhood within
+    each chosen member and its chart. Selection precedes tests and sequences.

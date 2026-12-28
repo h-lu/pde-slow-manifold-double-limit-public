@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FoldManifolds.theorem_A",
+    "FoldManifolds.theorem_B",
+    "FoldManifolds.theorem_C",
+    "FoldManifolds.theorem_8_3",
+    "FoldManifolds.theorem_10_6"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
