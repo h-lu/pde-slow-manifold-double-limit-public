@@ -1,8 +1,12 @@
 # Galerkin limits of slow manifolds through a reaction–diffusion fold
 
+[![Lean verification](https://github.com/h-lu/pde-slow-manifold-double-limit-public/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/pde-slow-manifold-double-limit-public/actions/runs/52201330556)
+
+**Formalization scope:** Theorems A, B, C, 8.3 and 10.6: all five selected results passed official verification. [official run](https://github.com/h-lu/pde-slow-manifold-double-limit-public/actions/runs/52201330556).
+
 **Haibo Lu · Shanghai Institute of Technology · December 2026**
 
-[![Paper](https://img.shields.io/badge/Paper-PDF-blue)](paper/fold.pdf) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE-PAPER.md) [![Lean verification](https://github.com/h-lu/pde-slow-manifold-double-limit-public/actions/workflows/lean.yml/badge.svg)](https://github.com/h-lu/pde-slow-manifold-double-limit-public/actions/workflows/lean.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656614.svg)](https://doi.org/10.5281/zenodo.25656614)
+[![Paper](https://img.shields.io/badge/Paper-PDF-blue)](paper/fold.pdf) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE-PAPER.md)  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25656614.svg)](https://doi.org/10.5281/zenodo.25656614)
 
 [Zenodo preprint and reproduction archive](https://doi.org/10.5281/zenodo.25656614) · [Hexagon 2612.08376v1](https://hexagonmath.org/2612.08376v1).
 
